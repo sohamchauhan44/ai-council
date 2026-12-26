@@ -1,0 +1,468 @@
+{
+  "lab": {
+    "meta": {
+      "simulated": true,
+      "n_items": 30,
+      "n_runs_per_item": 60,
+      "n_runs_total_per_condition": 1800,
+      "seed": 20261224,
+      "shared_bias_rho": 0.22,
+      "tokens_per_call": 480,
+      "seconds_per_call": 9.0,
+      "note": "Synthetic simulation; no LLM was called and no real benchmark was scored."
+    },
+    "items": [
+      {
+        "id": "Q01",
+        "category": "build vs buy",
+        "difficulty": 0.638,
+        "base_logit": -0.35852405588873415,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q02",
+        "category": "hiring",
+        "difficulty": 0.34,
+        "base_logit": 0.41534754355392944,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q03",
+        "category": "cloud architecture",
+        "difficulty": 0.138,
+        "base_logit": 0.9424719772609665,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q04",
+        "category": "data and privacy",
+        "difficulty": 0.718,
+        "base_logit": -0.5659108949234897,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q05",
+        "category": "budget allocation",
+        "difficulty": 0.752,
+        "base_logit": -0.6559856705684062,
+        "has_contradiction": false,
+        "n_issues": 5
+      },
+      {
+        "id": "Q06",
+        "category": "tooling choice",
+        "difficulty": 0.729,
+        "base_logit": -0.5963465326287307,
+        "has_contradiction": false,
+        "n_issues": 5
+      },
+      {
+        "id": "Q07",
+        "category": "build vs buy",
+        "difficulty": 0.296,
+        "base_logit": 0.5302264182555283,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q08",
+        "category": "hiring",
+        "difficulty": 0.802,
+        "base_logit": -0.785856423772793,
+        "has_contradiction": false,
+        "n_issues": 5
+      },
+      {
+        "id": "Q09",
+        "category": "cloud architecture",
+        "difficulty": 0.211,
+        "base_logit": 0.751845468431148,
+        "has_contradiction": false,
+        "n_issues": 5
+      },
+      {
+        "id": "Q10",
+        "category": "data and privacy",
+        "difficulty": 0.976,
+        "base_logit": -1.2386870468370856,
+        "has_contradiction": false,
+        "n_issues": 5
+      },
+      {
+        "id": "Q11",
+        "category": "budget allocation",
+        "difficulty": 0.656,
+        "base_logit": -0.40680287280912575,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q12",
+        "category": "tooling choice",
+        "difficulty": 0.324,
+        "base_logit": 0.45752667799372404,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q13",
+        "category": "build vs buy",
+        "difficulty": 0.622,
+        "base_logit": -0.31614945182913545,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q14",
+        "category": "hiring",
+        "difficulty": 0.686,
+        "base_logit": -0.4823892307018298,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q15",
+        "category": "cloud architecture",
+        "difficulty": 0.266,
+        "base_logit": 0.6087459447223562,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q16",
+        "category": "data and privacy",
+        "difficulty": 0.419,
+        "base_logit": 0.2108115857510704,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q17",
+        "category": "budget allocation",
+        "difficulty": 0.701,
+        "base_logit": -0.5228922447386037,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q18",
+        "category": "tooling choice",
+        "difficulty": 0.261,
+        "base_logit": 0.6213827972950372,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q19",
+        "category": "build vs buy",
+        "difficulty": 0.716,
+        "base_logit": -0.5611040663298701,
+        "has_contradiction": false,
+        "n_issues": 5
+      },
+      {
+        "id": "Q20",
+        "category": "hiring",
+        "difficulty": 0.264,
+        "base_logit": 0.6128181411028786,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q21",
+        "category": "cloud architecture",
+        "difficulty": 0.162,
+        "base_logit": 0.8778802012892338,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q22",
+        "category": "data and privacy",
+        "difficulty": 0.766,
+        "base_logit": -0.6927502205631804,
+        "has_contradiction": false,
+        "n_issues": 5
+      },
+      {
+        "id": "Q23",
+        "category": "budget allocation",
+        "difficulty": 0.535,
+        "base_logit": -0.09185269990608047,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q24",
+        "category": "tooling choice",
+        "difficulty": 0.416,
+        "base_logit": 0.21948858929486126,
+        "has_contradiction": false,
+        "n_issues": 5
+      },
+      {
+        "id": "Q25",
+        "category": "build vs buy",
+        "difficulty": 0.301,
+        "base_logit": 0.5163316783191644,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q26",
+        "category": "hiring",
+        "difficulty": 0.51,
+        "base_logit": -0.02642853322730776,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q27",
+        "category": "cloud architecture",
+        "difficulty": 0.601,
+        "base_logit": -0.26333545943613257,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q28",
+        "category": "data and privacy",
+        "difficulty": 0.661,
+        "base_logit": -0.41918628329470753,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q29",
+        "category": "budget allocation",
+        "difficulty": 0.676,
+        "base_logit": -0.45752944908075754,
+        "has_contradiction": true,
+        "n_issues": 5
+      },
+      {
+        "id": "Q30",
+        "category": "tooling choice",
+        "difficulty": 0.337,
+        "base_logit": 0.4235388228246948,
+        "has_contradiction": true,
+        "n_issues": 5
+      }
+    ],
+    "summary": [
+      {
+        "name": "single",
+        "label": "Single AI",
+        "note": "One model, one answer.",
+        "n": 1800,
+        "calls": 1,
+        "accuracy": 0.39611111111111114,
+        "accuracy_lo": 0.3737606349416687,
+        "accuracy_hi": 0.4189040868387804,
+        "evidence_q": 0.40153147478208906,
+        "evidence_ci": 0.0022998599085987063,
+        "contradiction_q": 0.051515151515151514,
+        "coverage": 0.3390835240101375,
+        "reasoning_q": 0.3400324651198058,
+        "tokens": 480.0,
+        "seconds": 9.5
+      },
+      {
+        "name": "panel",
+        "label": "Independent panel",
+        "note": "Six role agents answer independently; majority vote.",
+        "n": 1800,
+        "calls": 6,
+        "accuracy": 0.425,
+        "accuracy_lo": 0.4023460164408102,
+        "accuracy_hi": 0.4479734351119204,
+        "evidence_q": 0.3507247266410078,
+        "evidence_ci": 0.001786099085604319,
+        "contradiction_q": 0.09545454545454546,
+        "coverage": 0.7745933212210022,
+        "reasoning_q": 0.45781886011727096,
+        "tokens": 2880.0,
+        "seconds": 54.5
+      },
+      {
+        "name": "council",
+        "label": "AI Council",
+        "note": "Six roles, two debate rounds, evidence check, devil's advocate, Jury.",
+        "n": 1800,
+        "calls": 19,
+        "accuracy": 0.5644444444444444,
+        "accuracy_lo": 0.5414250361446955,
+        "accuracy_hi": 0.5871893610396248,
+        "evidence_q": 0.7588213362085607,
+        "evidence_ci": 0.006112163759637035,
+        "contradiction_q": 0.7780303030303031,
+        "coverage": 0.916487935708146,
+        "reasoning_q": 0.7716519172957306,
+        "tokens": 10944.0,
+        "seconds": 212.54
+      },
+      {
+        "name": "council_1round",
+        "label": "Council, 1 round",
+        "note": "Ablation: debate depth.",
+        "n": 1800,
+        "calls": 13,
+        "accuracy": 0.5572222222222222,
+        "accuracy_lo": 0.5341774271920061,
+        "accuracy_hi": 0.5800232875492437,
+        "evidence_q": 0.7541406865186597,
+        "evidence_ci": 0.006221287536005997,
+        "contradiction_q": 0.8090909090909091,
+        "coverage": 0.8632275203310721,
+        "reasoning_q": 0.7560816626154583,
+        "tokens": 6864.000000000001,
+        "seconds": 131.53999999999996
+      },
+      {
+        "name": "council_no_devil",
+        "label": "Council, no Devil's Advocate",
+        "note": "Ablation: remove the critic.",
+        "n": 1800,
+        "calls": 19,
+        "accuracy": 0.5638888888888889,
+        "accuracy_lo": 0.5408673532220507,
+        "accuracy_hi": 0.5866382991589565,
+        "evidence_q": 0.7318740441580606,
+        "evidence_ci": 0.006079215505819468,
+        "contradiction_q": 0.2727272727272727,
+        "coverage": 0.9159087231879095,
+        "reasoning_q": 0.6854026568662082,
+        "tokens": 10944.0,
+        "seconds": 212.54
+      },
+      {
+        "name": "council_no_evidence",
+        "label": "Council, no evidence check",
+        "note": "Ablation: remove claim verification.",
+        "n": 1800,
+        "calls": 19,
+        "accuracy": 0.3927777777777778,
+        "accuracy_lo": 0.3704675519389242,
+        "accuracy_hi": 0.4155447010216462,
+        "evidence_q": 0.3488170394693716,
+        "evidence_ci": 0.0018428589362909646,
+        "contradiction_q": 0.7977272727272727,
+        "coverage": 0.9165031388048105,
+        "reasoning_q": 0.6016500168057672,
+        "tokens": 10944.0,
+        "seconds": 212.54
+      }
+    ],
+    "tests": [
+      {
+        "vs": "single",
+        "council_wins": 453,
+        "other_wins": 150,
+        "p_value": 2.7107010874798003e-36
+      },
+      {
+        "vs": "panel",
+        "council_wins": 289,
+        "other_wins": 38,
+        "p_value": 6.132922518404958e-49
+      },
+      {
+        "vs": "council_1round",
+        "council_wins": 69,
+        "other_wins": 56,
+        "p_value": 0.2830852395827475
+      },
+      {
+        "vs": "council_no_devil",
+        "council_wins": 66,
+        "other_wins": 65,
+        "p_value": 1.0
+      },
+      {
+        "vs": "council_no_evidence",
+        "council_wins": 622,
+        "other_wins": 313,
+        "p_value": 2.7951958873550047e-24
+      }
+    ],
+    "conditions": [
+      {
+        "name": "single",
+        "label": "Single AI",
+        "n_agents": 1,
+        "rounds": 0,
+        "verify": false,
+        "devil": false,
+        "jury": false,
+        "note": "One model, one answer."
+      },
+      {
+        "name": "panel",
+        "label": "Independent panel",
+        "n_agents": 6,
+        "rounds": 0,
+        "verify": false,
+        "devil": false,
+        "jury": false,
+        "note": "Six role agents answer independently; majority vote."
+      },
+      {
+        "name": "council",
+        "label": "AI Council",
+        "n_agents": 6,
+        "rounds": 2,
+        "verify": true,
+        "devil": true,
+        "jury": true,
+        "note": "Six roles, two debate rounds, evidence check, devil's advocate, Jury."
+      },
+      {
+        "name": "council_1round",
+        "label": "Council, 1 round",
+        "n_agents": 6,
+        "rounds": 1,
+        "verify": true,
+        "devil": true,
+        "jury": true,
+        "note": "Ablation: debate depth."
+      },
+      {
+        "name": "council_no_devil",
+        "label": "Council, no Devil's Advocate",
+        "n_agents": 6,
+        "rounds": 2,
+        "verify": true,
+        "devil": false,
+        "jury": true,
+        "note": "Ablation: remove the critic."
+      },
+      {
+        "name": "council_no_evidence",
+        "label": "Council, no evidence check",
+        "n_agents": 6,
+        "rounds": 2,
+        "verify": false,
+        "devil": true,
+        "jury": true,
+        "note": "Ablation: remove claim verification."
+      }
+    ]
+  },
+  "db_counts": {
+    "users": 1,
+    "agents": 7,
+    "debates": 0,
+    "debate_participants": 0,
+    "debate_rounds": 0,
+    "messages": 0,
+    "arguments": 0,
+    "evidence": 0,
+    "evaluations": 180,
+    "final_reports": 0,
+    "agent_sessions": 0
+  }
+}
